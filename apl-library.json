@@ -1,0 +1,20 @@
+{
+  "name": "pystache",
+  "package": "pystache",
+  "version": "1.0.0",
+  "title": "مكتبة pystache — مكتبة pystache للغة APL للغة APL",
+  "description": "مكتبة pystache للغة APL. كلمات عربية للغة APL تلف حزمة pystache.",
+  "entry": "pystache_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pystache"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pystache"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pystache"
+}
