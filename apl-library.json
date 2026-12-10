@@ -3,7 +3,7 @@
  "package": "pystache",
  "version": "1.0.0",
  "title": "مكتبة pystache للغة APL",
- "description": "مكتبة pystache للغة APL. كلمات عربية للغة APL تلف حزمة pystache.",
+ "description": "قوالب Mustache في بايثون بأسماء عربية: العرض والسياق.",
  "entry": "pystache_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
